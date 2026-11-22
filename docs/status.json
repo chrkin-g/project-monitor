@@ -1,13 +1,13 @@
 {
-  "lastRun": "2026-11-19T18:01:06.435Z",
+  "lastRun": "2026-11-22T16:56:25.554Z",
   "projects": [
     {
       "name": "Inventar App",
       "provider": "Supabase",
       "status": "ok",
       "httpStatus": 401,
-      "responseTime": 264,
-      "lastChecked": "2026-11-19T18:00:59.400Z"
+      "responseTime": 244,
+      "lastChecked": "2026-11-22T16:56:19.990Z"
     },
     {
       "name": "App YourStyle",
@@ -15,8 +15,8 @@
       "frontendUrl": "https://yourstyle-seven.vercel.app/dashboard",
       "status": "ok",
       "httpStatus": 401,
-      "responseTime": 78,
-      "lastChecked": "2026-11-19T18:00:59.478Z"
+      "responseTime": 53,
+      "lastChecked": "2026-11-22T16:56:20.043Z"
     },
     {
       "name": "Bubensause",
@@ -25,7 +25,7 @@
       "status": "error",
       "httpStatus": null,
       "responseTime": null,
-      "lastChecked": "2026-11-19T18:00:59.503Z",
+      "lastChecked": "2026-11-22T16:56:20.062Z",
       "error": "fetch failed"
     },
     {
@@ -33,24 +33,24 @@
       "frontendUrl": "https://tools.kincon.de",
       "status": "ok",
       "httpStatus": 200,
-      "responseTime": 3602,
-      "lastChecked": "2026-11-19T18:01:03.105Z"
+      "responseTime": 1995,
+      "lastChecked": "2026-11-22T16:56:22.057Z"
     },
     {
       "name": "InnoMee-Marketing DB",
       "provider": "Neon",
       "status": "ok",
       "httpStatus": null,
-      "responseTime": 417,
-      "lastChecked": "2026-11-19T18:01:03.523Z"
+      "responseTime": 486,
+      "lastChecked": "2026-11-22T16:56:22.543Z"
     },
     {
       "name": "DesignYOU DB",
       "provider": "Neon",
       "status": "ok",
       "httpStatus": null,
-      "responseTime": 2912,
-      "lastChecked": "2026-11-19T18:01:06.435Z"
+      "responseTime": 3011,
+      "lastChecked": "2026-11-22T16:56:25.554Z"
     }
   ]
 }
